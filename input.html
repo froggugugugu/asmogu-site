@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>入れる — AsmoGu</title>
+<meta name="description" content="押して話す、スタンプ、日の複数選択、時間の目盛り。AsmoGu の予定の入れ方。">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header>
+<div class="wrap">
+<a class="logo" href="index.html"><img src="img/icon.png" width="32" height="32" alt="">ASMO<b>GU</b></a>
+<nav aria-label="ページ">
+<a href="index.html">トップ</a>
+<a href="view.html">見る</a>
+<a href="input.html" aria-current="page">入れる</a>
+<a href="style.html">自分好みに</a>
+<a href="more.html">もっと使う</a>
+<a href="pair.html">AsmoKaxa</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="intro"><div class="wrap">
+<h1>入れる</h1>
+<p class="lead">予定を入れるのが面倒だと、カレンダーは空白になります。AsmoGu は、入れるまでの手数を減らすことに力を注ぎました。</p>
+<nav class="toc" aria-label="このページの中"><a href="#voice">声で</a><a href="#stamp">スタンプで</a><a href="#many">まとめて</a><a href="#time">時間にさわって</a><a href="#edit">直す・動かす</a></nav>
+</div></div>
+
+<section id="voice"><div class="wrap split">
+<div>
+<span class="tag">声で</span>
+<h2>押している間だけ話す。<wbr>離せば、<wbr>もう入力済み</h2>
+<p class="lead">下の大きなボタンを押しながら、日時と題名を続けて話します。確認の画面には、日時も題名も入った状態で開きます。</p>
+<ul class="say">
+<li><q>明日15時に歯医者</q><span>明日の 15:00〜16:00、題名は「歯医者」</span></li>
+<li><q>来週の火曜、10時から2時間、打ち合わせ</q><span>来週火曜の 10:00〜12:00</span></li>
+<li><q>1月5日、新年会</q><span>1 月 5 日の終日</span></li>
+</ul>
+<p class="muted" style="margin-top:16px">音声は iPhone の中で文字にします。録音の保存も送信もしません。読み取れる言い方は日本語です。</p>
+</div>
+<div class="phone"><img src="img/voice.jpg" width="640" height="1391" loading="lazy" alt="新しい予定の確認の画面。歯医者、12 月 27 日 15 時から 16 時、長さのボタン、下に大きな登録のボタン"></div>
+</div></section>
+
+<section id="stamp" class="tight"><div class="wrap">
+<span class="tag">スタンプで</span>
+<h2>よく入れる予定は、<wbr>ポンと押すだけ</h2>
+<p class="lead">題名・時刻・場所・メモ・色を決めておくと、日を選んでスタンプを押すだけで登録できます。押しまちがえても、直後なら「取り消す」で戻せます。</p>
+<div class="grid g3">
+<figure><div class="phone"><img src="img/stamps.jpg" width="640" height="1391" loading="lazy" alt="月の表の上に開いたスタンプの一覧。ジム、通院、美容院、飲み会、有休、在宅勤務"></div><figcaption><b>押す</b>はじめから 6 つ入っています。</figcaption></figure>
+<figure><div class="phone"><img src="img/stamp-edit.jpg" width="640" height="1391" loading="lazy" alt="スタンプの編集。題名はジム、開始 19 時、終了 20 時"></div><figcaption><b>作る</b>記号か絵文字のアイコンを付けて。写して作ることもできます。</figcaption></figure>
+<figure><div class="phone"><img src="img/stamp-list.jpg" width="640" height="1391" loading="lazy" alt="スタンプの設定の一覧。それぞれに有効と無効のスイッチがある"></div><figcaption><b>しまう</b>使わない時期は、スイッチで無効に。</figcaption></figure>
+</div>
+</div></section>
+
+<section id="many" class="tight"><div class="wrap split flip">
+<div>
+<span class="tag">まとめて</span>
+<h2>飛び飛びの日にも、<wbr>一度で</h2>
+<p class="lead">シフトや習いごとのように、決まった曜日にならない予定に。日をいくつも選んでから、スタンプか「予定を入れる」を 1 回押すだけです。</p>
+<ul class="ticks">
+<li><b>31 日まで、月をまたいで選べる</b><span>選んだ日は、下の帯に並びます。</span></li>
+<li><b>声でもまとめて</b><span>選んでから話せば、選んだ日すべてに入ります。</span></li>
+<li><b>日ごとに別々の予定</b><span>あとから 1 日だけ直したり、消したりできます。</span></li>
+</ul>
+</div>
+<div class="phone"><img src="img/select.jpg" width="640" height="1391" loading="lazy" alt="月の表で 14・16・18・21 日を選んだところ。下の帯に選んだ日と、スタンプ、予定を入れるのボタン"></div>
+</div></section>
+
+<section id="time" class="tight"><div class="wrap split">
+<div>
+<span class="tag">時間にさわって</span>
+<h2>空いている所に、<wbr>枠を<wbr>置く</h2>
+<p class="lead">週・3 日・1 日の目盛りでは、空いた時間を押すと 1 時間の枠が出ます。上下のつまみで伸び縮み、枠を引けば移動。形が決まったら「予定を入れる」です。</p>
+<ul class="ticks">
+<li><b>15 分きざみでぴたり</b><span>前後の予定を見ながら、すき間に合わせられます。</span></li>
+<li><b>月の表なら、日を長押し</b><span>その日の新しい予定が、すぐに開きます。</span></li>
+</ul>
+</div>
+<div class="phone"><img src="img/slot.jpg" width="640" height="1391" loading="lazy" alt="1 日の目盛りの 16 時から 17 時に、つまみの付いた緑の枠が置かれている"></div>
+</div></section>
+
+<section id="edit" class="tight"><div class="wrap">
+<div class="night">
+<span class="tag inv">直す・動かす</span>
+<h2>入れたあとも、<wbr>同じ手軽さで</h2>
+<div class="grid g3 points">
+<div class="point"><b>長押しして引く</b><p>目盛りの予定を、別の時間や見えている別の日へ。離せば保存、直後なら取り消せます。</p></div>
+<div class="point"><b>長さはひと押し</b><p>30 分・1 時間・2 時間のボタン。開始を動かすと、終了がついてきます。</p></div>
+<div class="point"><b>くり返しも</b><p>毎日・毎週・毎月・毎年。直す範囲は「この予定」「これ以降」「すべて」から。</p></div>
+<div class="point"><b>通知</b><p>1 つの予定に 5 件まで。前もって知らせてほしい時間を選べます。</p></div>
+<div class="point"><b>場所とメモ</b><p>新しい予定でも、直すときでも、同じ並びの同じ画面で。</p></div>
+<div class="point"><b>圏外でも</b><p>入れた予定は iPhone に置いておき、つながったときに送ります。</p></div>
+</div>
+</div>
+</div></section>
+
+</main>
+<nav class="turns wrap" aria-label="前後のページ"><a class="turn" href="view.html" rel="prev"><small>前のページ</small>見る</a><a class="turn next" href="style.html"><small>次のページ</small>自分好みに</a></nav>
+<footer>
+<div class="wrap">
+<nav aria-label="フッター">
+<a href="index.html">トップ</a>
+<a href="view.html">見る</a>
+<a href="input.html" aria-current="page">入れる</a>
+<a href="style.html">自分好みに</a>
+<a href="more.html">もっと使う</a>
+<a href="pair.html">AsmoKaxa</a>
+<a href="privacy.html">プライバシーポリシー</a>
+<a href="support.html">サポート</a>
+</nav>
+<p>画面の予定・名前・金額は、すべて架空の見本です。AsmoGu は Google が提供・公認するアプリではありません。Google カレンダーは Google LLC の商標です。</p>
+<p>&copy; 2026 AsmoGu 開発者</p>
+</div>
+</footer>
+</body>
+</html>
