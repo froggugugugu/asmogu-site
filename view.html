@@ -12,7 +12,7 @@
 <a class="skip" href="#main">本文へ</a>
 <header>
 <div class="wrap">
-<a class="logo" href="index.html"><img src="img/icon.png" width="32" height="32" alt="">ASMO<b>GU</b></a>
+<a class="logo" href="index.html"><img src="img/icon.png" width="32" height="32" alt="">Asmo<b>Gu</b></a>
 <nav aria-label="ページ">
 <a href="index.html">トップ</a>
 <a href="view.html" aria-current="page">見る</a>
@@ -27,25 +27,39 @@
 <div class="intro"><div class="wrap">
 <h1>見る</h1>
 <p class="lead">ぱっと開いて、ひと月ぜんぶ。細かく見たい日は、週や 1 日に切り替えます。</p>
-<nav class="toc" aria-label="このページの中"><a href="#modes">4 つの表示</a><a href="#scroll">縦に続ける</a><a href="#marks">六曜と数字</a><a href="#widget">ウィジェット</a></nav>
+<nav class="toc" aria-label="このページの中"><a href="#modes">4 つの表示</a><a href="#island">浮かぶ島</a><a href="#scroll">縦に続ける</a><a href="#marks">六曜と数字</a><a href="#widget">ウィジェット</a></nav>
 </div></div>
 
 <section id="modes"><div class="wrap">
 <span class="tag">4 つの表示</span>
-<h2>月・週・3&nbsp;日・1&nbsp;日を、<wbr>上のメニューから</h2>
-<p class="lead">ボタンを押して、画面の違いを見てください。どの表示でも、上に年と月、下に「押して話す」があります。</p>
+<h2>月・週・3&nbsp;日・1&nbsp;日を、<wbr>手元の島から</h2>
+<p class="lead">操作のボタンは、画面の下に浮かぶ半透明の「島」にまとまっています。「表示」を押すと、4 つの表示を選ぶ板が開きます。4 つの違いを、ここで切り替えて見てください。</p>
 <div class="swap">
 <input type="radio" name="mode" id="m1" checked><label for="m1">月</label>
 <input type="radio" name="mode" id="m2"><label for="m2">週</label>
 <input type="radio" name="mode" id="m3"><label for="m3">3 日</label>
 <input type="radio" name="mode" id="m4"><label for="m4">1 日</label>
 <div class="panes">
-<figure><div class="phone"><img src="img/month.jpg" width="640" height="1391" loading="lazy" alt="月の表。各日のマスに日付、六曜、予定の帯が入る"></div><figcaption><b>月</b>各日のマスに、予定の題名が入るだけ並びます。</figcaption></figure>
+<figure><div class="phone"><img src="img/month.jpg" width="640" height="1391" loading="lazy" alt="月の表。各日のマスに日付、六曜、予定の帯が入る。前後の月の日はグレーの地で、太い線で区切られている"></div><figcaption><b>月</b>各日のマスに、予定の題名が入るだけ並びます。</figcaption></figure>
 <figure><div class="phone"><img src="img/week.jpg" width="640" height="1391" loading="lazy" alt="週の表示。7 日分の列に、予定が時間の長さの箱で並ぶ"></div><figcaption><b>週</b>空いている時間が、すき間として見えます。</figcaption></figure>
 <figure><div class="phone"><img src="img/three.jpg" width="640" height="1391" loading="lazy" alt="3 日の表示。26 日から 28 日の予定が、時刻つきの箱で並ぶ"></div><figcaption><b>3 日</b>今日から明後日までを、題名と時刻つきで。</figcaption></figure>
 <figure><div class="phone"><img src="img/day.jpg" width="640" height="1391" loading="lazy" alt="1 日の表示。10 時から 12 時の大掃除の箱と、12 時の位置に今の時刻の赤い線"></div><figcaption><b>1 日</b>赤い線が今の時刻。開くと、いまのあたりに合います。</figcaption></figure>
 </div>
 </div>
+</div></section>
+
+<section id="island" class="tight"><div class="wrap split flip">
+<div>
+<span class="tag">浮かぶ島</span>
+<h2>ボタンはひとつの島に、<wbr>親指の近くへ</h2>
+<p class="lead">押して話す、今日、表示、スタンプ、追加。よく使うボタンを、ひとつの島に集めました。後ろの予定が透けて見えます。</p>
+<ul class="ticks">
+<li><b>「今日」はひと押し</b><span>どの月を見ていても、今日へ戻ります。</span></li>
+<li><b>置き場所は自由</b><span>左端のボタンを引くと動きます。下の中央に近づけて離すと、元の場所に収まります。</span></li>
+<li><b>声を使わないなら小さく</b><span>設定で「押して話す」を消すと、島が低くなります。</span></li>
+</ul>
+</div>
+<div class="phone"><img src="img/menu.jpg" width="640" height="1391" loading="lazy" alt="島の「表示」を押したところ。月・週・3 日・1 日のアイコンと、日を選ぶ、選んでいる日を時間で見る、の板が島の上に開いている"></div>
 </div></section>
 
 <section id="scroll" class="tight"><div class="wrap split">
@@ -56,7 +70,7 @@
 <ul class="ticks">
 <li><b>月の境は太い線で</b><span>月ごとに地の濃さも変わるので、どこまでが今月かすぐ分かります。</span></li>
 <li><b>前は 12 か月、先は 24 か月</b><span>上の年と月は、送った先に合わせて変わります。</span></li>
-<li><b>「今日」でいつでも戻る</b><span>どれだけ先へ送っても、ひと押しで今日の週に戻ります。</span></li>
+<li><b>「今日」でいつでも戻る</b><span>どれだけ先へ送っても、島のボタンのひと押しで今日の週に戻ります。</span></li>
 </ul>
 </div>
 <div class="phone"><img src="img/scroll.jpg" width="640" height="1391" loading="lazy" alt="縦に続く月の表。12 月 31 日と 1 月 1 日の間に太い線が入り、12 月の地がわずかに濃い"></div>
